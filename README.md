@@ -25,5 +25,5 @@ Jobs • Internships • Entry-level roles • Collaboration
 
 ## Links
 
-Portfolio: https://jasonkennethn.pythonanywhere.com  
+Portfolio: https://jasonkennethn.vercel.app
 LinkedIn: https://www.linkedin.com/in/jason-kenneth-n
